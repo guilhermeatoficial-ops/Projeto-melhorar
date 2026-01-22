@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f1026;
+  color: #ffffff;
+}
+
+/* TOPO */
+.topo {
+  text-align: center;
+  padding: 40px 20px;
+  background: #1a1f5c;
+}
+
+.topo p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.secao h2 {
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #252b7a;
+  padding: 18px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.25s ease;
+  cursor: default;
+}
+
+/* hover de treino (leve) */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* links */
+.link {
+  cursor: pointer;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* RODAPÉ */
+.rodape {
+  text-align: center;
+  padding: 15px;
+  opacity: 0.6;
+}
